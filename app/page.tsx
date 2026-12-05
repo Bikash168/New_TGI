@@ -2,7 +2,8 @@ import EnquiryForm from "@/components/EnquiryForm";
 import ProgrammeTabs from "@/components/ProgrammeTabs";
 import Stories from "@/components/Stories";
 import Faq from "@/components/Faq";
-import { IconApply, IconChat, IconDownload, IconGlobe, IconMail, IconMapPin, IconMessage, IconPhone, IconSocial, RecruiterLogo } from "@/components/Icons";
+import ScrollReveal from "@/components/ScrollReveal";
+import { IconApply, IconChat, IconDownload, IconGlobe, IconMail, IconMapPin, IconMessage, IconPhone, IconSocial, RecruiterLogo, SectionDivider } from "@/components/Icons";
 import {
   site, tickerItems, heroBadges, keyNumbers, institutes, placementStats, recruiters, collaborations,
   whyTrident, gallery, scholarships, admissionSteps, socials,
@@ -31,6 +32,7 @@ export default function Home() {
       </header>
 
       <main id="top">
+        <ScrollReveal />
         <section className="hero">
           <div className="wrap hero__inner">
             <div className="hero__copy">
@@ -85,6 +87,7 @@ export default function Home() {
           </div>
         </section>
 
+        <SectionDivider variant="curve" from="#ffffff" to="#f6f8fb" />
         <section className="section section--soft">
           <div className="wrap">
             <div className="section-head">
@@ -107,8 +110,10 @@ export default function Home() {
           </div>
         </section>
 
+        <SectionDivider variant="wave" from="#f6f8fb" to="#ffffff" />
         <section className="section"><div className="wrap"><Stories /></div></section>
 
+        <SectionDivider variant="tilt" from="#ffffff" to="#0b1f3a" accent />
         <section className="section section--dark">
           <div className="wrap">
             <div className="section-head">
@@ -121,6 +126,7 @@ export default function Home() {
           </div>
         </section>
 
+        <SectionDivider variant="wave" from="#0b1f3a" to="#ffffff" />
         <section className="section">
           <div className="wrap">
             <div className="section-head">
@@ -131,6 +137,7 @@ export default function Home() {
           </div>
         </section>
 
+        <SectionDivider variant="zigzag" from="#ffffff" to="#f6f8fb" />
         <section className="section section--soft">
           <div className="wrap">
             <div className="section-head"><h2>Life and learning at Trident</h2></div>
@@ -154,6 +161,7 @@ export default function Home() {
           </div>
         </section>
 
+        <SectionDivider variant="curve" from="#f6f8fb" to="#ffffff" />
         <section className="section">
           <div className="wrap fees">
             <div className="fees__main">
@@ -173,6 +181,7 @@ export default function Home() {
           </div>
         </section>
 
+        <SectionDivider variant="tilt" from="#ffffff" to="#f6f8fb" />
         <section className="section section--soft">
           <div className="wrap faq">
             <div className="section-head"><h2>Frequently asked questions</h2></div>
@@ -180,6 +189,7 @@ export default function Home() {
           </div>
         </section>
 
+        <SectionDivider variant="curve" from="#f6f8fb" to="#f2a900" />
         <section className="cta">
           <div className="wrap cta__inner">
             <h2>Seats for {site.admissionYear} are filling. Talk to a counsellor today.</h2>

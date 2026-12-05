@@ -79,3 +79,36 @@ export function RecruiterLogo({ name }: { name: string }) {
     </span>
   );
 }
+
+export function SectionDivider({
+  variant = "curve",
+  from = "#ffffff",
+  to = "#f6f8fb",
+  accent = false,
+}: {
+  variant?: "curve" | "wave" | "tilt" | "zigzag";
+  from?: string;
+  to?: string;
+  accent?: boolean;
+}) {
+  const paths: Record<string, string> = {
+    curve: "M0,0 Q720,56 1440,0 L1440,56 L0,56 Z",
+    wave: "M0,24 C360,56 720,-8 1080,28 C1260,46 1380,32 1440,20 L1440,56 L0,56 Z",
+    tilt: "M0,48 L1440,0 L1440,56 L0,56 Z",
+    zigzag: "M0,36 L180,10 L360,38 L540,12 L720,38 L900,12 L1080,38 L1260,10 L1440,36 L1440,56 L0,56 Z",
+  };
+  const strokePaths: Record<string, string> = {
+    curve: "M0,0 Q720,56 1440,0",
+    wave: "M0,24 C360,56 720,-8 1080,28 C1260,46 1380,32 1440,20",
+    tilt: "M0,48 L1440,0",
+    zigzag: "M0,36 L180,10 L360,38 L540,12 L720,38 L900,12 L1080,38 L1260,10 L1440,36",
+  };
+  return (
+    <div className="divider" style={{ backgroundColor: from }} aria-hidden="true">
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <path d={paths[variant]} fill={to} />
+        {accent && <path d={strokePaths[variant]} fill="none" stroke="#f2a900" strokeWidth="3" />}
+      </svg>
+    </div>
+  );
+}

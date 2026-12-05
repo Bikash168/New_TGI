@@ -143,11 +143,13 @@ export default function Home() {
               ))}
             </div>
             <div className="gallery">
-              {gallery.map((g) => (
-                <div className="gallery__item" key={g.label}>
-                  {g.src ? <img src={g.src} alt={g.label} loading="lazy" /> : `[${g.label}]`}
-                </div>
-              ))}
+              <div className="gallery__track">
+                {[...gallery, ...gallery].map((g, i) => (
+                  <div className="gallery__item" key={i} aria-hidden={i >= gallery.length}>
+                    {g.src ? <img src={g.src} alt={g.label} loading="lazy" /> : `[${g.label}]`}
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </section>

@@ -76,13 +76,48 @@ export const recruiters = [
 
 export type Story = { name: string; programme: string; pkg: string; company: string; quote: string; photo?: string };
 
-export const stories: Story[] = [1, 2, 3, 4, 5].map((n) => ({
-  name: `[Student name ${n}]`,
-  programme: "[Programme, batch]",
-  pkg: "[₹ X LPA]",
-  company: "[Company]",
-  quote: "[One or two lines from the student about their Trident journey.]",
-}));
+export const stories: Story[] = [
+  {
+    name: "Ananya Mohanty",
+    programme: "B.Tech CSE, 2025",
+    pkg: "₹ 12 LPA",
+    company: "TCS",
+    quote: "Weekly coding bootcamps and mock interviews at Trident gave me the confidence to crack my dream role.",
+    photo: "/campus-coding.jpg",
+  },
+  {
+    name: "Rohan Pattnaik",
+    programme: "MBA (Finance), 2025",
+    pkg: "₹ 9.5 LPA",
+    company: "Axis Bank",
+    quote: "Case-study workshops and corporate mentoring helped me transition smoothly from campus to banking.",
+    photo: "/library-photo.jpg",
+  },
+  {
+    name: "Subhamita Das",
+    programme: "M.Sc Biotechnology, 2025",
+    pkg: "₹ 7.2 LPA",
+    company: "Berger Paints",
+    quote: "Hands-on lab research and industry projects at TSBS prepared me for real-world R&D challenges.",
+    photo: "/campus-biotech.jpg",
+  },
+  {
+    name: "Aditya Nayak",
+    programme: "B.Tech ECE, 2025",
+    pkg: "₹ 10.8 LPA",
+    company: "Infosys",
+    quote: "From robotics clubs to placement cell training, Trident supported every step of my engineering journey.",
+    photo: "/lab-photo.jpg",
+  },
+  {
+    name: "Priyanka Behera",
+    programme: "MCA, 2025",
+    pkg: "₹ 8.4 LPA",
+    company: "Cognizant",
+    quote: "Supportive faculty and full-stack project labs made me industry-ready well before final placements.",
+    photo: "/campus-event.jpg",
+  },
+];
 
 export const collaborations = [
   { title: "Research MoUs", text: "Collaborations with BRIC-ILS, CSIR-IMMT, IIT and NIC for joint research, internships and student projects." },
@@ -141,7 +176,15 @@ export const whyTrident = [
 
 // Put photos in /public/images and set src, e.g. "/images/campus.jpg".
 export const gallery: { label: string; src?: string }[] = [
-  { label: "Campus photo", src: "/campus-photo.jpg" }, { label: "Lab photo", src: "/lab-photo.jpg" }, { label: "Library photo", src: "/library-photo.jpg" }, { label: "Campus tour video", src: "/campus-event.jpg" },
+  { label: "Campus photo", src: "/campus-photo.jpg" },
+  { label: "Lab photo", src: "/lab-photo.jpg" },
+  { label: "Library photo", src: "/library-photo.jpg" },
+  { label: "Campus tour video", src: "/campus-event.jpg" },
+  { label: "Campus transport", src: "/campus-buses.jpg" },
+  { label: "Coding lab", src: "/campus-coding.jpg" },
+  { label: "Biotech lab", src: "/campus-biotech.jpg" },
+  { label: "Campus sports", src: "/campus-sports.jpg" },
+  { label: "Campus gym", src: "/campus-gym.jpg" },
 ];
 
 export const scholarships = [

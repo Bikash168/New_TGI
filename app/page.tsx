@@ -2,7 +2,7 @@ import EnquiryForm from "@/components/EnquiryForm";
 import ProgrammeTabs from "@/components/ProgrammeTabs";
 import Stories from "@/components/Stories";
 import Faq from "@/components/Faq";
-import { IconApply, IconChat, IconDownload, IconMessage, IconPhone, IconSocial } from "@/components/Icons";
+import { IconApply, IconChat, IconDownload, IconMessage, IconPhone, IconSocial, RecruiterLogo } from "@/components/Icons";
 import {
   site, tickerItems, heroBadges, keyNumbers, institutes, placementStats, recruiters, collaborations,
   whyTrident, gallery, scholarships, admissionSteps, socials,
@@ -41,7 +41,13 @@ export default function Home() {
                 Biotechnology, MSW and MPH — approved by AICTE, affiliated to BPUT and Utkal University.
               </p>
               <div className="badges">
-                {heroBadges.map((b) => <div className="badge" key={b.title}><strong>{b.title}</strong><span>{b.sub}</span></div>)}
+                {heroBadges.map((b) => (
+                  <div className="badge" key={b.title}>
+                    <img src={`/${b.title.toLowerCase()}-logo.png`} alt={b.title} className="badge__logo" />
+                    <strong>{b.title}</strong>
+                    <span>{b.sub}</span>
+                  </div>
+                ))}
               </div>
               <div className="hero__links">
                 <a href={site.whatsappHref} className="btn btn--ghost" target="_blank" rel="noopener">WhatsApp us</a>
@@ -67,7 +73,9 @@ export default function Home() {
             <div className="grid">
               {institutes.map((it) => (
                 <a key={it.code} href={it.url} className="card inst" target="_blank" rel="noopener">
-                  <span className="inst__code">{it.code}</span>
+                  <div className="inst__head">
+                    <img src={`/${it.code.toLowerCase()}-logo.png`} alt={it.name} className="inst__logo" />
+                  </div>
                   <h3>{it.name}</h3>
                   <p>{it.programmes}</p>
                   <span className="inst__link">{it.url.replace("https://", "")} →</span>
@@ -89,7 +97,11 @@ export default function Home() {
             <h3 className="subhead">Our recruiters</h3>
             <div className="logos">
               <div className="marquee">
-                {[...recruiters, ...recruiters].map((r, i) => <span key={i} aria-hidden={i >= recruiters.length}>{r}</span>)}
+                {[...recruiters, ...recruiters].map((r, i) => (
+                  <span key={i} aria-hidden={i >= recruiters.length} className="logos__item">
+                    <RecruiterLogo name={r} />
+                  </span>
+                ))}
               </div>
             </div>
           </div>
@@ -179,10 +191,18 @@ export default function Home() {
 
       <footer className="footer">
         <div className="wrap footer__grid">
-          <div className="footer__col">
+          <div className="footer__col footer__col--brand">
             <img src="/trident-logo.png" alt={site.name} className="footer__logo" />
-            <span>{site.address}</span>
-            <span>Phone / WhatsApp: {site.phoneDisplay}</span>
+            <p className="footer__desc">
+              Where Education Meets Excellence — Trident Academy of Technology empowers future professionals with quality education, innovation, and industry-ready skills.
+            </p>
+            <div className="footer__contact">
+              <a href="https://contactus.tat.ac.in/" target="_blank" rel="noopener">
+                F2/A, Chandaka Industrial Estate, In front of Infocity, Bhubaneswar, Odisha, Pin: 751024, India
+              </a>
+              <a href={site.phoneHref}>+91 98611 91195</a>
+              <a href="mailto:info@trident.ac.in">info@trident.ac.in</a>
+            </div>
           </div>
           <div className="footer__col">
             <strong>Our institutes</strong>

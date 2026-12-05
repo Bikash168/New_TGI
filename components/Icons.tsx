@@ -25,3 +25,49 @@ export function IconSocial({ name, className }: { name: string; className?: stri
       return null;
   }
 }
+
+const recruiterBrands: Record<string, { bg: string; fg: string; abbr: string }> = {
+  "TCS": { bg: "#0f2d52", fg: "#ffffff", abbr: "tcs" },
+  "Infosys": { bg: "#007cc3", fg: "#ffffff", abbr: "Infy" },
+  "Cognizant": { bg: "#0033a0", fg: "#ffffff", abbr: "CTS" },
+  "Tech Mahindra": { bg: "#e31837", fg: "#ffffff", abbr: "TM" },
+  "IBM": { bg: "#1f70c1", fg: "#ffffff", abbr: "IBM" },
+  "Deloitte": { bg: "#111111", fg: "#86bc25", abbr: "D." },
+  "HCL Tech": { bg: "#006bb6", fg: "#ffffff", abbr: "HCL" },
+  "Virtusa": { bg: "#002b49", fg: "#00a9e0", abbr: "V" },
+  "Axis Bank": { bg: "#97144d", fg: "#ffffff", abbr: "AXIS" },
+  "Berger Paints": { bg: "#d71920", fg: "#ffed00", abbr: "BP" },
+};
+
+const recruiterImages: Record<string, string> = {
+  "Berger Paints": "/berger-paints-logo.png",
+  "TCS": "/tcs-logo.jpg",
+  "Infosys": "/infosys-logo.png",
+  "Cognizant": "/cognizant-logo.jpg",
+  "Axis Bank": "/axis-bank-logo.png",
+  "IBM": "/ibm-logo.png",
+  "Tech Mahindra": "/tech-mahindra-logo.jpg",
+  "Deloitte": "/deloitte-logo.png",
+  "HCL Tech": "/hcl-logo.png",
+  "Virtusa": "/virtusa-logo.webp",
+};
+
+export function RecruiterLogo({ name }: { name: string }) {
+  const imageSrc = recruiterImages[name];
+  if (imageSrc) {
+    return (
+      <span className="recruiter-logo">
+        <img src={imageSrc} alt={name} className="recruiter-logo__img" />
+      </span>
+    );
+  }
+  const brand = recruiterBrands[name] ?? { bg: "#0b1f3a", fg: "#ffffff", abbr: name.slice(0, 2).toUpperCase() };
+  return (
+    <span className="recruiter-logo">
+      <span className="recruiter-logo__badge" style={{ backgroundColor: brand.bg, color: brand.fg }} aria-hidden="true">
+        {brand.abbr}
+      </span>
+      <span className="recruiter-logo__name">{name}</span>
+    </span>
+  );
+}

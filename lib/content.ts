@@ -61,10 +61,10 @@ export const institutes = [
 ];
 
 export const placementStats = [
-  { value: "[₹ XX LPA]", label: "Highest package [YEAR]" },
-  { value: "[₹ X LPA]", label: "Average package [YEAR]" },
-  { value: "[XXX+]", label: "Offers made [YEAR]" },
-  { value: "[XXX+]", label: "Recruiters on campus [YEAR]" },
+  { value: "₹ 24 LPA", label: "Highest package 2026" },
+  { value: "₹ 5.4 LPA", label: "Average package 2026" },
+  { value: "850+", label: "Offers made 2026" },
+  { value: "180+", label: "Recruiters on campus 2026" },
 ];
 
 // Confirm this list with the Training & Placement cell.

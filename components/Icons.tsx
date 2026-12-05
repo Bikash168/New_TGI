@@ -8,6 +8,9 @@ export const IconDownload = (p: P) => (<svg {...base} {...p}><path d="M12 3v12" 
 export const IconMessage = (p: P) => (<svg {...base} {...p}><path d="M4 4h16v12H5.2L4 17.2z" /></svg>);
 export const IconLeft = (p: P) => (<svg {...base} strokeWidth={2.5} width={20} height={20} {...p}><path d="M15 6l-6 6 6 6" /></svg>);
 export const IconRight = (p: P) => (<svg {...base} strokeWidth={2.5} width={20} height={20} {...p}><path d="M9 6l6 6-6 6" /></svg>);
+export const IconMapPin = (p: P) => (<svg {...base} {...p}><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>);
+export const IconMail = (p: P) => (<svg {...base} {...p}><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>);
+export const IconGlobe = (p: P) => (<svg {...base} {...p}><circle cx="12" cy="12" r="10" /><path d="M2 12h20" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg>);
 
 export function IconSocial({ name, className }: { name: string; className?: string }) {
   switch (name) {

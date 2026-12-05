@@ -2,7 +2,7 @@ import EnquiryForm from "@/components/EnquiryForm";
 import ProgrammeTabs from "@/components/ProgrammeTabs";
 import Stories from "@/components/Stories";
 import Faq from "@/components/Faq";
-import { IconApply, IconChat, IconDownload, IconMessage, IconPhone, IconSocial, RecruiterLogo } from "@/components/Icons";
+import { IconApply, IconChat, IconDownload, IconGlobe, IconMail, IconMapPin, IconMessage, IconPhone, IconSocial, RecruiterLogo } from "@/components/Icons";
 import {
   site, tickerItems, heroBadges, keyNumbers, institutes, placementStats, recruiters, collaborations,
   whyTrident, gallery, scholarships, admissionSteps, socials,
@@ -199,16 +199,28 @@ export default function Home() {
               Where Education Meets Excellence — Trident Group of Institutions empowers future professionals with quality education, innovation, and industry-ready skills.
             </p>
             <div className="footer__contact">
-              <a href="https://contactus.tat.ac.in/" target="_blank" rel="noopener">
-                F2/A, Chandaka Industrial Estate, In front of Infocity, Bhubaneswar, Odisha, Pin: 751024, India
+              <a href="https://contactus.tat.ac.in/" target="_blank" rel="noopener" className="footer__item">
+                <IconMapPin />
+                <span>F2/A, Chandaka Industrial Estate, In front of Infocity, Bhubaneswar, Odisha, Pin: 751024, India</span>
               </a>
-              <a href={site.phoneHref}>+91 98611 91195</a>
-              <a href="mailto:info@trident.ac.in">info@trident.ac.in</a>
+              <a href={site.phoneHref} className="footer__item">
+                <IconPhone />
+                <span>+91 98611 91195</span>
+              </a>
+              <a href="mailto:info@trident.ac.in" className="footer__item">
+                <IconMail />
+                <span>info@trident.ac.in</span>
+              </a>
             </div>
           </div>
           <div className="footer__col">
             <strong>Our institutes</strong>
-            {institutes.map((i) => <a key={i.code} href={i.url} target="_blank" rel="noopener">{i.url.replace("https://", "")}</a>)}
+            {institutes.map((i) => (
+              <a key={i.code} href={i.url} target="_blank" rel="noopener" className="footer__item">
+                <IconGlobe />
+                <span>{i.url.replace("https://", "")}</span>
+              </a>
+            ))}
           </div>
           <div className="footer__col">
             <strong>Follow us</strong>

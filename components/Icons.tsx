@@ -50,6 +50,11 @@ const recruiterImages: Record<string, string> = {
   "Deloitte": "/deloitte-logo.png",
   "HCL Tech": "/hcl-logo.png",
   "Virtusa": "/virtusa-logo.webp",
+  "ICICI Bank": "/icici-bank-logo.webp",
+  "Bandhan Bank": "/bandhan-bank-logo.jpg",
+  "HDFC Bank": "/hdfc-bank-logo.png",
+  "Capgemini": "/capgemini-logo.png",
+  "Accenture": "/accenture-logo.png",
 };
 
 export function RecruiterLogo({ name }: { name: string }) {

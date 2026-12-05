@@ -71,6 +71,7 @@ export const placementStats = [
 export const recruiters = [
   "TCS", "Infosys", "Cognizant", "Tech Mahindra", "IBM",
   "Deloitte", "HCL Tech", "Virtusa", "Axis Bank", "Berger Paints",
+  "ICICI Bank", "Bandhan Bank", "HDFC Bank", "Capgemini", "Accenture",
 ];
 
 export type Story = { name: string; programme: string; pkg: string; company: string; quote: string; photo?: string };
@@ -140,7 +141,7 @@ export const whyTrident = [
 
 // Put photos in /public/images and set src, e.g. "/images/campus.jpg".
 export const gallery: { label: string; src?: string }[] = [
-  { label: "Campus photo" }, { label: "Lab photo" }, { label: "Library photo" }, { label: "Campus tour video" },
+  { label: "Campus photo", src: "/campus-photo.jpg" }, { label: "Lab photo", src: "/lab-photo.jpg" }, { label: "Library photo", src: "/library-photo.jpg" }, { label: "Campus tour video", src: "/campus-event.jpg" },
 ];
 
 export const scholarships = [

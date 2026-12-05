@@ -83,7 +83,7 @@ export const stories: Story[] = [
     pkg: "₹ 12 LPA",
     company: "TCS",
     quote: "Weekly coding bootcamps and mock interviews at Trident gave me the confidence to crack my dream role.",
-    photo: "/campus-coding.jpg",
+    photo: "/student-1.jpg",
   },
   {
     name: "Rohan Pattnaik",
@@ -91,7 +91,7 @@ export const stories: Story[] = [
     pkg: "₹ 9.5 LPA",
     company: "Axis Bank",
     quote: "Case-study workshops and corporate mentoring helped me transition smoothly from campus to banking.",
-    photo: "/library-photo.jpg",
+    photo: "/student-2.jpg",
   },
   {
     name: "Subhamita Das",
@@ -99,7 +99,7 @@ export const stories: Story[] = [
     pkg: "₹ 7.2 LPA",
     company: "Berger Paints",
     quote: "Hands-on lab research and industry projects at TSBS prepared me for real-world R&D challenges.",
-    photo: "/campus-biotech.jpg",
+    photo: "/student-3.jpg",
   },
   {
     name: "Aditya Nayak",
@@ -107,7 +107,7 @@ export const stories: Story[] = [
     pkg: "₹ 10.8 LPA",
     company: "Infosys",
     quote: "From robotics clubs to placement cell training, Trident supported every step of my engineering journey.",
-    photo: "/lab-photo.jpg",
+    photo: "/student-4.jpg",
   },
   {
     name: "Priyanka Behera",
@@ -115,7 +115,7 @@ export const stories: Story[] = [
     pkg: "₹ 8.4 LPA",
     company: "Cognizant",
     quote: "Supportive faculty and full-stack project labs made me industry-ready well before final placements.",
-    photo: "/campus-event.jpg",
+    photo: "/student-5.jpg",
   },
 ];
 

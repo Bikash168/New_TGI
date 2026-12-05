@@ -194,7 +194,7 @@ export default function Home() {
       <footer className="footer">
         <div className="wrap footer__grid">
           <div className="footer__col footer__col--brand">
-            <img src="/trident-logo.png" alt={site.name} className="footer__logo" />
+            <img src="/trident-logo-footer.png" alt={site.name} className="footer__logo" />
             <p className="footer__desc">
               Where Education Meets Excellence — Trident Group of Institutions empowers future professionals with quality education, innovation, and industry-ready skills.
             </p>
@@ -218,7 +218,7 @@ export default function Home() {
             {institutes.map((i) => (
               <a key={i.code} href={i.url} target="_blank" rel="noopener" className="footer__item">
                 <IconGlobe />
-                <span>{i.url.replace("https://", "")}</span>
+                <span>{i.name} ({i.code})</span>
               </a>
             ))}
           </div>

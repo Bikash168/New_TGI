@@ -194,7 +194,7 @@ export default function Home() {
           <div className="footer__col footer__col--brand">
             <img src="/trident-logo.png" alt={site.name} className="footer__logo" />
             <p className="footer__desc">
-              Where Education Meets Excellence — Trident Academy of Technology empowers future professionals with quality education, innovation, and industry-ready skills.
+              Where Education Meets Excellence — Trident Group of Institutions empowers future professionals with quality education, innovation, and industry-ready skills.
             </p>
             <div className="footer__contact">
               <a href="https://contactus.tat.ac.in/" target="_blank" rel="noopener">
